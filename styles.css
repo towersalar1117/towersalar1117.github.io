@@ -1,0 +1,502 @@
+
+/* =========================================
+   TOMÁS TORRES ALARCÓN
+   IDENTIDAD VISUAL
+   ========================================= */
+
+:root {
+    --navy: #061D2C;
+    --gold: #D4AF37;
+    --ivory: #F6F3EA;
+    --sky: #62B5E5;
+    --red: #CE1126;
+    --white: #FFFFFF;
+    --text: #344451;
+    --heading-font: 'Cormorant Garamond', Georgia, serif;
+    --body-font: 'Montserrat', Arial, sans-serif;
+}
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: var(--body-font);
+    background: var(--ivory);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--sky);
+    outline-offset: 5px;
+}
+
+::selection {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+/* MENÚ DE NAVEGACIÓN */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--navy);
+    border-bottom: 1px solid rgba(212,175,55,.3);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.brand {
+    font-family: var(--heading-font);
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--ivory);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--ivory);
+    font-size: 12px;
+    font-weight: 500;
+    transition: color .3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--gold);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PORTADA PRINCIPAL */
+
+.hero {
+    min-height: 88vh;
+    padding: 70px 25px;
+    background: radial-gradient(
+        ellipse at center,
+        #123548 0%,
+        var(--navy) 75%
+    );
+    color: var(--ivory);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-logo {
+    width: 320px;
+    max-width: 80%;
+    margin-bottom: 25px;
+    animation: fadeUp 1s ease both;
+}
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 7vw, 85px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 2px;
+    animation: fadeUp 1s .15s ease both;
+}
+
+.hero-location {
+    color: var(--ivory);
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin: 20px 0 35px;
+}
+
+.tricolor {
+    display: flex;
+    width: 120px;
+    height: 4px;
+    margin: 25px auto;
+    overflow: hidden;
+    border-radius: 2px;
+}
+
+.tricolor span:nth-child(1) {
+    background: #FCD116;
+    width: 50%;
+}
+
+.tricolor span:nth-child(2) {
+    background: #003893;
+    width: 25%;
+}
+
+.tricolor span:nth-child(3) {
+    background: var(--red);
+    width: 25%;
+}
+
+/* BOTONES */
+
+.btn-primary {
+    display: inline-block;
+    padding: 15px 30px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+
+.btn-primary:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-3px);
+}
+
+/* SECCIONES GENERALES */
+
+.section {
+    padding: 100px 6%;
+}
+
+.section-alt {
+    background: var(--white);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-label {
+    color: #80651D;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section h2 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: clamp(40px, 5vw, 60px);
+    font-weight: 600;
+    margin: 10px 0 25px;
+    line-height: 1.2;
+}
+
+.section h2::after {
+    content: '';
+    display: block;
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 18px;
+}
+
+.section p {
+    font-size: 15px;
+    max-width: 850px;
+    margin-bottom: 18px;
+}
+
+/* BIOGRAFÍA */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 65px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.about-image {
+    border: 1px solid var(--gold);
+    padding: 10px;
+}
+
+.about-image img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+.about-text h3 {
+    font-family: var(--heading-font);
+    font-size: 36px;
+    color: var(--navy);
+    margin-bottom: 20px;
+}
+
+/* TARJETAS DE CAJICÁ */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.info-card {
+    padding: 35px 25px;
+    background: var(--ivory);
+    border: 1px solid rgba(128,101,29,.25);
+    border-top: 3px solid var(--gold);
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(6,29,44,.08);
+}
+
+.info-card h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: 27px;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+/* DOCUMENTOS Y ACTUALIDAD */
+
+.empty-state {
+    margin-top: 35px;
+    padding: 45px 25px;
+    text-align: center;
+    border: 1px dashed #B8A77D;
+    color: var(--text);
+    font-size: 14px;
+}
+
+/* REDES SOCIALES */
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-links a {
+    padding: 13px 28px;
+    background: var(--navy);
+    color: var(--ivory);
+    border: 1px solid var(--navy);
+    font-size: 13px;
+    font-weight: 500;
+    transition: all .3s ease;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+}
+
+/* PIE DE PÁGINA */
+
+.footer {
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 60px 25px 30px;
+    text-align: center;
+    border-top: 3px solid var(--gold);
+}
+
+.footer h3 {
+    font-family: var(--heading-font);
+    font-size: 32px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    font-size: 12px;
+}
+
+.copyright {
+    opacity: .75;
+    margin-top: 30px;
+}
+
+/* ANIMACIONES */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* TABLETAS */
+
+@media (max-width: 1024px) {
+
+    .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .brand {
+        font-size: 21px;
+    }
+
+    .about-grid {
+        gap: 35px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 16px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 20px 30px;
+        gap: 0;
+        border-bottom: 2px solid var(--gold);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 13px 0;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 85vh;
+        padding: 55px 20px;
+    }
+
+    .hero-logo {
+        width: 240px;
+    }
+
+    .hero-location {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .about-image {
+        max-width: 380px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .social-links {
+        flex-direction: column;
+    }
+
+    .social-links a {
+        text-align: center;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
