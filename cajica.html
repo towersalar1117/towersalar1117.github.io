@@ -1,0 +1,483 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Observatorio Municipal de Cajicá | Tomás Torres Alarcón</title>
+
+    <meta name="description" content="Observatorio independiente de Cajicá. Indicadores demográficos, económicos, sociales y fiscales, documentos públicos y estadísticas territoriales.">
+
+    <meta name="author" content="Tomás Torres Alarcón">
+    <meta name="theme-color" content="#061D2C">
+
+    <link rel="icon" href="assets/logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="observatorio.css?v=1.0">
+
+    <script src="observatorio.js?v=1.0" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVEGACIÓN -->
+
+    <header class="obs-header">
+
+        <a href="index.html" class="obs-brand">
+            <img src="assets/logo.png" alt="Tomás Torres Alarcón">
+        </a>
+
+        <nav class="obs-nav" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="#indicadores">Indicadores</a>
+            <a href="#dimensiones">Dimensiones</a>
+            <a href="#biblioteca">Documentos</a>
+            <a href="#metodologia">Metodología</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+
+        <section class="obs-hero">
+
+            <span class="obs-eyebrow">
+                INFORMACIÓN · ANÁLISIS · TRANSPARENCIA
+            </span>
+
+            <h1>Observatorio Municipal de Cajicá</h1>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Conocer el municipio a través de los datos.
+            </p>
+
+            <span class="obs-independent">
+                Iniciativa ciudadana independiente
+            </span>
+
+            <a href="#indicadores" class="obs-button">
+                Explorar indicadores
+            </a>
+
+        </section>
+
+        <!-- INFORMACIÓN GENERAL -->
+
+        <section class="obs-section" id="indicadores">
+
+            <div class="obs-container">
+
+                <span class="obs-label">
+                    PERFIL TERRITORIAL
+                </span>
+
+                <h2>Cajicá en cifras</h2>
+
+                <p class="obs-description">
+                    Indicadores fundamentales para comprender
+                    la realidad demográfica, económica y
+                    territorial del municipio.
+                </p>
+
+                <div class="obs-update">
+                    Ficha estadística de referencia:
+                    7 de julio de 2026.
+                    Cada indicador conserva su año original.
+                </div>
+
+                <div class="kpi-grid" id="kpi-grid">
+
+                    <article class="kpi-card">
+                        <span>POBLACIÓN PROYECTADA</span>
+                        <strong>126.436</strong>
+                        <p>Habitantes · 2026</p>
+                        <small>DANE · Ficha territorial, p. 2</small>
+                    </article>
+
+                    <article class="kpi-card">
+                        <span>DENSIDAD POBLACIONAL</span>
+                        <strong>2.464</strong>
+                        <p>Habitantes por km² · 2026</p>
+                        <small>DANE · Ficha territorial, p. 2</small>
+                    </article>
+
+                    <article class="kpi-card">
+                        <span>POBLACIÓN URBANA</span>
+                        <strong>63,1 %</strong>
+                        <p>79.761 habitantes · 2026</p>
+                        <small>DANE · Ficha territorial, p. 2</small>
+                    </article>
+
+                    <article class="kpi-card">
+                        <span>POBLACIÓN RURAL</span>
+                        <strong>36,9 %</strong>
+                        <p>46.675 habitantes · 2026</p>
+                        <small>DANE · Ficha territorial, p. 2</small>
+                    </article>
+
+                    <article class="kpi-card">
+                        <span>VALOR AGREGADO</span>
+                        <strong>$2,59 B</strong>
+                        <p>Billones COP · 2023</p>
+                        <small>
+                            Cálculo propio con datos DANE,
+                            ficha territorial, p. 10
+                        </small>
+                    </article>
+
+                    <article class="kpi-card">
+                        <span>DESEMPEÑO FISCAL</span>
+                        <strong>61,3</strong>
+                        <p>Puntos sobre 100 · 2024</p>
+                        <small>DNP · Ficha territorial, p. 12</small>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DIMENSIONES DE ANÁLISIS -->
+
+        <section class="obs-section obs-section-alt" id="dimensiones">
+
+            <div class="obs-container">
+
+                <span class="obs-label">
+                    ANÁLISIS TERRITORIAL
+                </span>
+
+                <h2>Dimensiones del observatorio</h2>
+
+                <p class="obs-description">
+                    Explora los diferentes sectores del municipio,
+                    sus indicadores y su evolución histórica.
+                </p>
+
+                <div class="dimension-grid" id="dimension-grid">
+
+                    <a class="dimension-card" href="#demografia">
+                        <span>01</span>
+                        <h3>Demografía y población</h3>
+                        <p>Crecimiento y estructura poblacional.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#finanzas">
+                        <span>02</span>
+                        <h3>Finanzas públicas</h3>
+                        <p>Presupuesto, ingresos y desempeño fiscal.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#gestion">
+                        <span>03</span>
+                        <h3>Gestión pública</h3>
+                        <p>Desempeño institucional y transparencia.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#movilidad">
+                        <span>04</span>
+                        <h3>Movilidad e infraestructura</h3>
+                        <p>Transporte, vías e infraestructura municipal.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#economia">
+                        <span>05</span>
+                        <h3>Economía y gastronomía</h3>
+                        <p>Actividad productiva y desarrollo económico.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#deporte">
+                        <span>06</span>
+                        <h3>Deporte y alto rendimiento</h3>
+                        <p>Programas e infraestructura deportiva.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#servicios">
+                        <span>07</span>
+                        <h3>Vivienda y servicios públicos</h3>
+                        <p>Cobertura y acceso a servicios esenciales.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#educacion">
+                        <span>08</span>
+                        <h3>Educación y juventud</h3>
+                        <p>Cobertura, calidad y participación juvenil.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#seguridad">
+                        <span>09</span>
+                        <h3>Seguridad y convivencia</h3>
+                        <p>Indicadores de seguridad ciudadana.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#salud">
+                        <span>10</span>
+                        <h3>Salud pública</h3>
+                        <p>Estadísticas vitales y condiciones de salud.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#territorio">
+                        <span>11</span>
+                        <h3>Ordenamiento territorial</h3>
+                        <p>Catastro, predios y desarrollo territorial.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#innovacion">
+                        <span>12</span>
+                        <h3>Ciencia e innovación</h3>
+                        <p>Competitividad y ciudades modernas.</p>
+                    </a>
+
+                    <a class="dimension-card" href="#paz">
+                        <span>13</span>
+                        <h3>Paz y víctimas</h3>
+                        <p>Conflicto armado y reincorporación.</p>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TABLEROS ESTADÍSTICOS -->
+
+        <section class="obs-section" id="tableros">
+
+            <div class="obs-container">
+
+                <span class="obs-label">
+                    DATOS ABIERTOS
+                </span>
+
+                <h2>Tableros estadísticos</h2>
+
+                <div class="obs-filters">
+
+                    <label for="filter-year">Año de referencia</label>
+
+                    <select id="filter-year" disabled>
+                        <option value="all">Todos los años</option>
+                    </select>
+
+                    <label for="filter-search">Buscar indicador</label>
+
+                    <input
+                        type="search"
+                        id="filter-search"
+                        placeholder="Ej. población, educación..."
+                        disabled
+                    >
+
+                </div>
+
+                <div id="indicator-panels" aria-live="polite">
+
+                    <p>
+                        Tableros estadísticos en construcción.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- BIBLIOTECA DOCUMENTAL -->
+
+        <section class="obs-section obs-section-alt" id="biblioteca">
+
+            <div class="obs-container">
+
+                <span class="obs-label">
+                    DOCUMENTACIÓN Y TRANSPARENCIA
+                </span>
+
+                <h2>Biblioteca documental</h2>
+
+                <div class="document-grid">
+
+                    <article class="document-card">
+
+                        <span>ESTADÍSTICAS TERRITORIALES</span>
+
+                        <h3>Ficha territorial de Cajicá 2026</h3>
+
+                        <p>
+                            Documento de referencia generado el
+                            7 de julio de 2026, con 94 indicadores
+                            distribuidos en 11 dimensiones.
+                        </p>
+
+                        <small>
+                            Fuente primaria indicada: DNP — TerriData.
+                        </small>
+
+                        <a href="https://terridata.dnp.gov.co/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Consultar portal TerriData
+                        </a>
+
+                    </article>
+
+                    <article class="document-card">
+
+                        <span>PLANEACIÓN MUNICIPAL</span>
+
+                        <h3>Plan de Desarrollo Municipal</h3>
+
+                        <p>Cajicá Ideal 2024-2027.</p>
+
+                        <a href="https://cajica.gov.co/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Consultar Alcaldía de Cajicá
+                        </a>
+
+                    </article>
+
+                    <article class="document-card">
+
+                        <span>DEMOGRAFÍA</span>
+
+                        <h3>Proyecciones de población</h3>
+
+                        <p>
+                            Información estadística y
+                            proyecciones demográficas.
+                        </p>
+
+                        <a href="https://www.dane.gov.co/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Consultar DANE
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- METODOLOGÍA -->
+
+        <section class="obs-section" id="metodologia">
+
+            <div class="obs-container">
+
+                <span class="obs-label">
+                    RIGOR ESTADÍSTICO
+                </span>
+
+                <h2>Fuentes y metodología</h2>
+
+                <div class="methodology-content">
+
+                    <h3>1. Procedencia de los datos</h3>
+
+                    <p>
+                        El observatorio utiliza información de
+                        fuentes públicas, estadísticas territoriales
+                        y documentos institucionales.
+                    </p>
+
+                    <h3>2. Temporalidad</h3>
+
+                    <p>
+                        Cada indicador conserva su año de referencia.
+                        La fecha de publicación de una ficha no
+                        implica que todos sus datos correspondan
+                        al mismo año.
+                    </p>
+
+                    <h3>3. Tratamiento de la información</h3>
+
+                    <p>
+                        Se distingue entre registros administrativos,
+                        proyecciones estadísticas y cálculos propios.
+                        Los datos no disponibles no se reemplazan
+                        por estimaciones sin respaldo.
+                    </p>
+
+                    <h3>4. Independencia</h3>
+
+                    <p>
+                        Este observatorio es una iniciativa
+                        ciudadana independiente y no representa
+                        oficialmente a ninguna entidad gubernamental.
+                    </p>
+
+                    <h3>5. Referencia estadística principal</h3>
+
+                    <p>
+                        <cite>
+                            Cajicá: Ficha territorial.
+                        </cite>
+                        (2026, 7 de julio).
+                        Documento estadístico de 19 páginas.
+                        Fuente primaria indicada en el documento:
+                        TerriData, Departamento Nacional de Planeación.
+                    </p>
+
+                    <p>
+                        Portal de referencia:
+                        <a href="https://terridata.dnp.gov.co/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            terridata.dnp.gov.co
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="obs-footer">
+
+        <h2>Observatorio Municipal de Cajicá</h2>
+
+        <p>Una iniciativa independiente de Tomás Torres Alarcón.</p>
+
+        <div class="obs-tricolor">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav aria-label="Información legal">
+            <a href="index.html">Página principal</a>
+            <a href="privacidad.html">Privacidad</a>
+            <a href="aviso-legal.html">Aviso legal</a>
+            <a href="transparencia.html">Transparencia</a>
+        </nav>
+
+        <p class="obs-copyright">
+            © 2026 Tomás Torres Alarcón.
+            Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>
