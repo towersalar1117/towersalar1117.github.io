@@ -1080,3 +1080,38 @@ select:focus-visible {
     }
 
 }
+
+/* =========================================
+   CITACIÓN MULTIDOCUMENTAL
+   ========================================= */
+
+.indicator-source {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.indicator-source p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.indicator-nature {
+    display: inline-block;
+    background: #F6F3EA;
+    color: #061D2C;
+    border: 1px solid #D4AF37;
+    padding: 5px 10px;
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.indicator-source a {
+    color: #80651D;
+    font-size: 11px;
+    text-decoration: underline;
+}
