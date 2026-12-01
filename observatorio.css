@@ -1057,3 +1057,26 @@ select:focus-visible {
         width: 100%;
     }
 }
+
+/* =========================================
+   INDICADORES CUALITATIVOS
+   ========================================= */
+
+.indicator-value.indicator-qualitative {
+    display: block;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.15;
+    color: #061D2C;
+    overflow-wrap: anywhere;
+    margin: 15px 0;
+}
+
+@media (max-width: 768px) {
+
+    .indicator-value.indicator-qualitative {
+        font-size: 28px;
+    }
+
+}
