@@ -1186,6 +1186,48 @@
   "tipo": "Estadística",
   "nota": ""
 }
+
+,
+  {
+    "id": "segundo-cultivo-permanente",
+    "dimension": "economia",
+    "nombre": "Segundo cultivo permanente en términos de toneladas producidas",
+    "valor": "Otros frutales",
+    "unidad": "Tipo de cultivo",
+    "anio": 2025,
+    "fuente": "UPRA",
+    "pagina": 11,
+    "url": "https://terridata.dnp.gov.co/",
+    "tipo": "Indicador cualitativo",
+    "nota": "Clasificación según volumen de producción."
+  },
+  {
+    "id": "tercer-cultivo-permanente",
+    "dimension": "economia",
+    "nombre": "Tercer cultivo permanente en términos de toneladas producidas",
+    "valor": "Arándano",
+    "unidad": "Tipo de cultivo",
+    "anio": 2024,
+    "fuente": "UPRA",
+    "pagina": 11,
+    "url": "https://terridata.dnp.gov.co/",
+    "tipo": "Indicador cualitativo",
+    "nota": "Clasificación según volumen de producción."
+  },
+  {
+    "id": "rango-desempeno-fiscal",
+    "dimension": "finanzas",
+    "nombre": "Rango del puntaje del nuevo Índice de Desempeño Fiscal",
+    "valor": "Vulnerable",
+    "unidad": "Categoría de desempeño fiscal",
+    "anio": 2024,
+    "fuente": "DNP",
+    "pagina": 13,
+    "url": "https://terridata.dnp.gov.co/",
+    "tipo": "Indicador cualitativo",
+    "nota": "Categoría 3: puntaje igual o superior a 60 e inferior a 70."
+  }
 ]
+
 
 
