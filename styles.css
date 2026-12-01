@@ -587,3 +587,363 @@ button:focus-visible {
         padding: 14px 24px;
     }
 }
+
+/* =========================================
+   BIOGRAFÍA Y TRAYECTORIA V1.1
+   ========================================= */
+
+/* BIOGRAFÍA */
+
+.about-grid {
+    align-items: start;
+}
+
+.about-image {
+    padding: 10px;
+    border: 1px solid var(--gold);
+}
+
+.about-image img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+}
+
+.about-text h3 {
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.about-text .about-subtitle {
+    color: #80651D;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    line-height: 1.9;
+}
+
+/* BLOQUES DEL PERFIL */
+
+.profile-block {
+    margin-top: 90px;
+    padding-top: 55px;
+    border-top: 1px solid rgba(128, 101, 29, .25);
+    scroll-margin-top: 100px;
+}
+
+/* FORMACIÓN ACADÉMICA */
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.education-card {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid rgba(128, 101, 29, .25);
+    border-top: 3px solid var(--gold);
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(6, 29, 44, .08);
+}
+
+.education-number {
+    display: block;
+    font-family: var(--heading-font);
+    font-size: 45px;
+    line-height: 1;
+    color: #9B792B;
+    margin-bottom: 20px;
+}
+
+.education-card h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: 29px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    font-size: 14px;
+}
+
+.education-status {
+    display: inline-block;
+    color: #80651D;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 10px;
+}
+
+/* TRAYECTORIA PROFESIONAL */
+
+.career-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: start;
+    gap: 65px;
+    margin-top: 40px;
+}
+
+/* LÍNEA DE TIEMPO */
+
+.timeline {
+    position: relative;
+    border-left: 2px solid var(--gold);
+    padding-left: 30px;
+    margin-left: 7px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 40px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -38px;
+    top: 7px;
+    width: 14px;
+    height: 14px;
+    background: var(--gold);
+    border: 3px solid var(--ivory);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--gold);
+}
+
+.timeline-date {
+    display: block;
+    color: #80651D;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.timeline-item h3 {
+    font-family: var(--heading-font);
+    color: var(--navy);
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.timeline-item h4 {
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.timeline-item p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* FOTOGRAFÍA DE TRAYECTORIA */
+
+.career-photo {
+    background: var(--white);
+    padding: 10px;
+    border: 1px solid var(--gold);
+    position: sticky;
+    top: 110px;
+}
+
+.career-photo img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: center;
+}
+
+.career-photo figcaption {
+    padding: 20px 12px 12px;
+    font-size: 11px;
+    line-height: 1.8;
+    color: var(--text);
+    text-align: center;
+}
+
+/* FORMACIÓN COMPLEMENTARIA */
+
+.course-card {
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 40px;
+    border-left: 4px solid var(--gold);
+    margin-top: 30px;
+}
+
+.course-card h3 {
+    font-family: var(--heading-font);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.course-card h4 {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.course-card p {
+    color: var(--ivory);
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* IDIOMAS */
+
+.languages-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.language-item {
+    background: var(--white);
+    border: 1px solid rgba(128, 101, 29, .25);
+    padding: 30px;
+}
+
+.language-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.language-header h3 {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    color: var(--navy);
+}
+
+.language-header span {
+    color: #80651D;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.language-bar {
+    height: 7px;
+    background: #E5E0D4;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.language-bar div {
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #9B792B,
+        #D4AF37
+    );
+    border-radius: 5px;
+}
+
+.section .language-note {
+    font-size: 11px;
+    color: #666666;
+    margin-top: 15px;
+}
+
+/* ADAPTACIÓN A TABLETAS */
+
+@media (max-width: 1024px) {
+
+    .education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .career-grid {
+        gap: 35px;
+    }
+
+    .education-card {
+        padding: 25px;
+    }
+
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media (max-width: 768px) {
+
+    .profile-block {
+        margin-top: 55px;
+        padding-top: 35px;
+    }
+
+    .about-text h3 {
+        font-size: 32px;
+    }
+
+    .education-grid,
+    .career-grid,
+    .languages-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .education-card {
+        padding: 25px;
+    }
+
+    .timeline {
+        padding-left: 22px;
+    }
+
+    .timeline-item::before {
+        left: -30px;
+    }
+
+    .timeline-item h3 {
+        font-size: 27px;
+    }
+
+    .career-photo {
+        position: static;
+        max-width: 420px;
+        width: 100%;
+        margin: 20px auto 0;
+    }
+
+    .course-card {
+        padding: 25px;
+    }
+
+    .course-card h3 {
+        font-size: 27px;
+    }
+
+    .language-item {
+        padding: 22px;
+    }
+
+}
