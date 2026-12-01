@@ -127,8 +127,16 @@ async function cargarIndicadores() {
             indicador &&
             typeof indicador.id === "string" &&
             typeof indicador.nombre === "string" &&
-            typeof indicador.valor === "number" &&
-            Number.isFinite(indicador.valor) &&
+(
+    (
+        typeof indicador.valor === "number" &&
+        Number.isFinite(indicador.valor)
+    ) ||
+    (
+        typeof indicador.valor === "string" &&
+        indicador.valor.trim().length > 0
+    )
+) &&
             Number.isInteger(indicador.anio) &&
             DIMENSIONES.some(d => d.id === indicador.dimension) &&
             !ids.has(indicador.id);
@@ -273,15 +281,16 @@ function obtenerIndicadoresFiltrados() {
             d => d.id === indicador.dimension
         );
 
-        const texto = normalizarTexto([
-            indicador.nombre,
-            indicador.fuente,
-            indicador.unidad,
-            indicador.nota,
-            indicador.tipo,
-            indicador.anio,
-            dimension?.nombre
-        ].join(" "));
+const texto = normalizarTexto([
+    indicador.nombre,
+    indicador.valor,
+    indicador.fuente,
+    indicador.unidad,
+    indicador.nota,
+    indicador.tipo,
+    indicador.anio,
+    dimension?.nombre
+].join(" "));
 
         const coincideBusqueda =
             estado.busqueda === "" ||
@@ -410,7 +419,16 @@ function crearTarjetaIndicador(indicador) {
 
     valor.className = "indicator-value";
 
+if (typeof indicador.valor === "number") {
+
     valor.textContent = formatearNumero(indicador.valor);
+
+} else {
+
+    valor.textContent = indicador.valor;
+    valor.classList.add("indicator-qualitative");
+
+}
 
     const unidad = document.createElement("p");
 
