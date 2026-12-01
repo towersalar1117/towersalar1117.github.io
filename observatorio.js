@@ -285,6 +285,9 @@ const texto = normalizarTexto([
     indicador.nombre,
     indicador.valor,
     indicador.fuente,
+    indicador.documento || CONFIG.documentTitle,
+    indicador.fecha_publicacion,
+    indicador.naturaleza,
     indicador.unidad,
     indicador.nota,
     indicador.tipo,
@@ -468,7 +471,8 @@ if (typeof indicador.valor === "number") {
     return tarjeta;
 }
 
-/* CITACIÓN INDIVIDUAL */
+
+/* CITACIÓN MULTIDOCUMENTAL */
 
 function crearFuente(indicador) {
 
@@ -476,14 +480,44 @@ function crearFuente(indicador) {
 
     fuente.className = "indicator-source";
 
+    const documento =
+        indicador.documento || CONFIG.documentTitle;
+
     const referencia = document.createElement("p");
 
     referencia.textContent =
-        "Fuente: " + (indicador.fuente || "Sin especificar") +
-        ". " + CONFIG.documentTitle +
-        ", p. " + (indicador.pagina || "sin especificar") + ".";
+        "Fuente: " +
+        (indicador.fuente || "Sin especificar") +
+        ". " + documento +
+        (indicador.pagina
+            ? ", p. " + indicador.pagina
+            : "") + ".";
 
     fuente.appendChild(referencia);
+
+    if (indicador.fecha_publicacion) {
+
+        const fecha = document.createElement("p");
+
+        fecha.textContent =
+            "Fecha de publicación: " +
+            indicador.fecha_publicacion;
+
+        fuente.appendChild(fecha);
+    }
+
+    if (indicador.naturaleza) {
+
+        const naturaleza = document.createElement("span");
+
+        naturaleza.className =
+            "indicator-nature";
+
+        naturaleza.textContent =
+            indicador.naturaleza;
+
+        fuente.appendChild(naturaleza);
+    }
 
     if (indicador.url) {
 
@@ -491,22 +525,29 @@ function crearFuente(indicador) {
 
             const url = new URL(indicador.url);
 
-            if (url.protocol === "https:" ||
-                url.protocol === "http:") {
+            if (
+                url.protocol === "https:" ||
+                url.protocol === "http:"
+            ) {
 
                 const enlace = document.createElement("a");
 
                 enlace.href = url.href;
                 enlace.target = "_blank";
                 enlace.rel = "noopener noreferrer";
-                enlace.textContent = "Consultar portal de referencia";
+
+                enlace.textContent =
+                    "Consultar fuente de referencia";
 
                 fuente.appendChild(enlace);
             }
 
         } catch (error) {
 
-            console.warn("Enlace de fuente inválido:", indicador.id);
+            console.warn(
+                "Enlace de fuente inválido:",
+                indicador.id
+            );
         }
     }
 
@@ -579,19 +620,22 @@ function descargarCSV(datos, nombreArchivo) {
         return;
     }
 
-    const encabezados = [
-        "ID",
-        "Dimension",
-        "Indicador",
-        "Valor",
-        "Unidad",
-        "Anio",
-        "Fuente",
-        "Pagina",
-        "URL",
-        "Tipo",
-        "Nota"
-    ];
+const encabezados = [
+    "ID",
+    "Dimension",
+    "Indicador",
+    "Valor",
+    "Unidad",
+    "Anio",
+    "Fuente",
+    "Documento",
+    "Fecha_publicacion",
+    "Naturaleza",
+    "Pagina",
+    "URL",
+    "Tipo",
+    "Nota"
+];
 
     function escaparCSV(valor) {
 
@@ -613,21 +657,24 @@ function descargarCSV(datos, nombreArchivo) {
             d => d.id === indicador.dimension
         );
 
-        return [
-            indicador.id,
-            dimension?.nombre || indicador.dimension,
-            indicador.nombre,
-            typeof indicador.valor === "number"
-                ? String(indicador.valor).replace(".", ",")
-                : indicador.valor,
-            indicador.unidad,
-            indicador.anio,
-            indicador.fuente,
-            indicador.pagina,
-            indicador.url,
-            indicador.tipo,
-            indicador.nota
-        ].map(escaparCSV).join(";");
+return [
+    indicador.id,
+    dimension?.nombre || indicador.dimension,
+    indicador.nombre,
+    typeof indicador.valor === "number"
+        ? String(indicador.valor).replace(".", ",")
+        : indicador.valor,
+    indicador.unidad,
+    indicador.anio,
+    indicador.fuente,
+    indicador.documento || CONFIG.documentTitle,
+    indicador.fecha_publicacion,
+    indicador.naturaleza,
+    indicador.pagina,
+    indicador.url,
+    indicador.tipo,
+    indicador.nota
+].map(escaparCSV).join(";");
 
     });
 
