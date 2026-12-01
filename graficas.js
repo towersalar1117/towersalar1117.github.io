@@ -193,6 +193,89 @@
             fuente: "Observatorio de Ciudades Modernas · Ficha territorial, p. 18.",
             anio: 2024
         }
+,
+{
+    titulo: "Ejecución del sector transporte",
+    subtitulo: "Porcentaje de ejecución · 2024",
+    tipo: "bar",
+    etiquetas: ["Ejecución física", "Ejecución presupuestal"],
+    series: [{
+        ids: [
+            "ejecucion-fisica-transporte",
+            "ejecucion-presupuestal-transporte"
+        ],
+        color: [colores.azul, colores.dorado]
+    }],
+    fuente: "Alcaldía de Cajicá · Informe de Gestión 2024, p. 103.",
+    anio: 2024
+},
+
+{
+    titulo: "Formación deportiva y detección de talentos",
+    subtitulo: "Participantes reportados · 2024",
+    tipo: "bar",
+    etiquetas: [
+        "Formación deportiva",
+        "Detección de talentos"
+    ],
+    series: [{
+        ids: [
+            "formacion-deportiva-2024",
+            "deteccion-talentos-2024"
+        ],
+        color: [colores.azul, colores.dorado]
+    }],
+    fuente: "Alcaldía de Cajicá · Informe de Gestión 2024. Los participantes pueden coincidir.",
+    anio: 2024
+},
+
+{
+    titulo: "Apoyo al deporte de alto rendimiento",
+    subtitulo: "Registros por programa · No acumulables",
+    tipo: "bar",
+    etiquetas: [
+        "Apoyos en competencias",
+        "Participantes en altos logros",
+        "Preparación integral",
+        "Becas deportivas"
+    ],
+    series: [{
+        ids: [
+            "apoyos-competencias-2024",
+            "participantes-altos-logros-2024",
+            "preparacion-integral-2024",
+            "becas-deportivas-2024"
+        ],
+        color: [
+            colores.azul,
+            colores.dorado,
+            colores.azul,
+            colores.dorado
+        ]
+    }],
+    fuente: "Alcaldía de Cajicá · Informe de Gestión 2024.",
+    anio: 2024
+},
+
+{
+    titulo: "Cumplimiento de la política pública deportiva",
+    subtitulo: "Porcentaje de cumplimiento · 2024",
+    tipo: "bar",
+    etiquetas: [
+        "Metas de producto",
+        "Metas de resultado"
+    ],
+    series: [{
+        ids: [
+            "politica-deporte-producto",
+            "politica-deporte-resultado"
+        ],
+        color: [colores.azul, colores.dorado]
+    }],
+    fuente: "Alcaldía de Cajicá · Informe Ejecutivo de Políticas Públicas.",
+    anio: 2024
+}
+
     ];
 
     async function iniciarGraficas() {
