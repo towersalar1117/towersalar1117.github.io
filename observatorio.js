@@ -68,6 +68,7 @@ async function iniciarObservatorio() {
         configurarFiltroAnio();
         configurarEventos();
         configurarNavegacion();
+       configurarDescargas();
 
         renderizarIndicadores();
 
@@ -507,4 +508,145 @@ function mostrarMensaje(texto, error = false) {
     mensaje.textContent = texto;
 
     elementos.paneles.replaceChildren(mensaje);
+}
+
+/* =========================================
+   SISTEMA DE DESCARGA DE DATOS ABIERTOS
+   ========================================= */
+
+function configurarDescargas() {
+
+    const botonTodos =
+        document.getElementById("download-all");
+
+    const botonFiltrados =
+        document.getElementById("download-filtered");
+
+    if (!botonTodos || !botonFiltrados) return;
+
+    botonTodos.disabled = false;
+    botonFiltrados.disabled = false;
+
+    botonTodos.addEventListener("click", () => {
+
+        descargarCSV(
+            indicadores,
+            "cajica_indicadores_completos"
+        );
+
+    });
+
+    botonFiltrados.addEventListener("click", () => {
+
+        descargarCSV(
+            obtenerIndicadoresFiltrados(),
+            "cajica_indicadores_filtrados"
+        );
+
+    });
+}
+
+function descargarCSV(datos, nombreArchivo) {
+
+    const estadoDescarga =
+        document.getElementById("download-status");
+
+    if (!datos.length) {
+
+        if (estadoDescarga) {
+            estadoDescarga.textContent =
+                "No hay indicadores para descargar.";
+        }
+
+        return;
+    }
+
+    const encabezados = [
+        "ID",
+        "Dimension",
+        "Indicador",
+        "Valor",
+        "Unidad",
+        "Anio",
+        "Fuente",
+        "Pagina",
+        "URL",
+        "Tipo",
+        "Nota"
+    ];
+
+    function escaparCSV(valor) {
+
+        let texto = String(valor ?? "");
+
+        if (
+            typeof valor === "string" &&
+            /^[\s]*[=+\-@\t\r]/.test(texto)
+        ) {
+            texto = "'" + texto;
+        }
+
+        return '"' + texto.replace(/"/g, '""') + '"';
+    }
+
+    const filas = datos.map(indicador => {
+
+        const dimension = DIMENSIONES.find(
+            d => d.id === indicador.dimension
+        );
+
+        return [
+            indicador.id,
+            dimension?.nombre || indicador.dimension,
+            indicador.nombre,
+            typeof indicador.valor === "number"
+                ? String(indicador.valor).replace(".", ",")
+                : indicador.valor,
+            indicador.unidad,
+            indicador.anio,
+            indicador.fuente,
+            indicador.pagina,
+            indicador.url,
+            indicador.tipo,
+            indicador.nota
+        ].map(escaparCSV).join(";");
+
+    });
+
+    const contenido = "\uFEFF" + [
+        encabezados.map(escaparCSV).join(";"),
+        ...filas
+    ].join("\r\n");
+
+    const archivo = new Blob(
+        [contenido],
+        { type: "text/csv;charset=utf-8;" }
+    );
+
+    const fecha = new Date()
+        .toISOString()
+        .slice(0, 10);
+
+    const url = URL.createObjectURL(archivo);
+
+    const enlace = document.createElement("a");
+
+    enlace.href = url;
+
+    enlace.download =
+        nombreArchivo + "_" + fecha + ".csv";
+
+    document.body.appendChild(enlace);
+
+    enlace.click();
+
+    enlace.remove();
+
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+    if (estadoDescarga) {
+        estadoDescarga.textContent =
+            "Archivo generado con " +
+            datos.length + " indicadores.";
+    }
 }
