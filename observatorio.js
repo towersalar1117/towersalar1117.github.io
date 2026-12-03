@@ -715,3 +715,78 @@ return [
             datos.length + " indicadores.";
     }
 }
+
+
+
+/* =========================================
+   CORRECCIÓN DE NAVEGACIÓN POR ANCLAS
+   ========================================= */
+
+(function () {
+
+    const destino = window.location.hash;
+
+    if (!destino) return;
+
+    let usuarioInteractuo = false;
+
+    function registrarInteraccion() {
+        usuarioInteractuo = true;
+    }
+
+    window.addEventListener("wheel", registrarInteraccion, {
+        passive: true,
+        once: true
+    });
+
+    window.addEventListener("touchstart", registrarInteraccion, {
+        passive: true,
+        once: true
+    });
+
+    window.addEventListener("keydown", registrarInteraccion, {
+        once: true
+    });
+
+    function ajustarNavegacion() {
+
+        if (usuarioInteractuo) return;
+
+        if (window.location.hash !== destino) return;
+
+        const seccion = document.getElementById(
+            destino.substring(1)
+        );
+
+        if (!seccion) return;
+
+        seccion.scrollIntoView({
+            behavior: "instant",
+            block: "start"
+        });
+
+    }
+
+    function iniciarAjuste() {
+
+        setTimeout(ajustarNavegacion, 500);
+        setTimeout(ajustarNavegacion, 1500);
+        setTimeout(ajustarNavegacion, 2500);
+
+    }
+
+    if (document.readyState === "complete") {
+
+        iniciarAjuste();
+
+    } else {
+
+        window.addEventListener("load", iniciarAjuste, {
+            once: true
+        });
+
+    }
+
+})();
+
+/* FIN CORRECCIÓN DE NAVEGACIÓN */
