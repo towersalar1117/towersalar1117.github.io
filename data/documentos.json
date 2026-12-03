@@ -6,8 +6,8 @@
         "entidad": "Alcaldía de Cajicá",
         "categoria": "Estadísticas",
         "anio": 2026,
-        "vigencia": "2026",
-        "descripcion": "Consolidado de indicadores estadísticos, demográficos, económicos, sociales y territoriales del municipio.",
+        "vigencia": "2026",    
+        "descripcion": "Documento de referencia generado el 7 de julio de 2026, con 94 indicadores distribuidos en 11 dimensiones territoriales. Fuente primaria indicada: DNP - TerriData.",
         "url": "https://cajica.gov.co/planeacion-estrategica/",
         "tipo": "Portal documental"
     },
@@ -176,6 +176,30 @@
         "vigencia": "Consulta 2026",
         "descripcion": "Herramientas institucionales de seguimiento a políticas públicas municipales, incluyendo juventud, vivienda, turismo, primera infancia, mujer y género.",
         "url": "https://cajica.gov.co/secretaria-de-planeacion/",
+        "tipo": "Portal documental"
+    }
+
+,
+    {
+        "id": "portal-terridata-dnp",
+        "titulo": "TerriData - Sistema de Estadísticas Territoriales",
+        "entidad": "Departamento Nacional de Planeación (DNP)",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "Consulta permanente",
+        "descripcion": "Sistema de información territorial para la consulta de indicadores municipales y departamentales de Colombia. Fuente primaria indicada en la ficha territorial de Cajicá.",
+        "url": "https://terridata.dnp.gov.co/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "portal-estadistico-dane",
+        "titulo": "DANE - Estadísticas y proyecciones de población",
+        "entidad": "Departamento Administrativo Nacional de Estadística (DANE)",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "Consulta permanente",
+        "descripcion": "Portal oficial de información estadística, censos, proyecciones demográficas e indicadores sociales y económicos de Colombia.",
+        "url": "https://www.dane.gov.co/",
         "tipo": "Portal documental"
     }
 ]
