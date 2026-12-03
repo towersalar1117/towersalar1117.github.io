@@ -1587,3 +1587,42 @@ button:focus-visible {
 }
 
 /* FIN OBSERVATORIO MUNICIPAL */
+
+/* =========================================
+   AJUSTE MÓVIL DEL OBSERVATORIO MUNICIPAL
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .home-observatory > .container {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 24px;
+        padding-right: 24px;
+        box-sizing: border-box;
+    }
+
+    .home-observatory h2 {
+        font-size: clamp(30px, 8vw, 38px);
+        line-height: 1.15;
+        overflow-wrap: break-word;
+    }
+
+    .home-obs-label {
+        display: block;
+        line-height: 1.6;
+        letter-spacing: 1.5px;
+    }
+
+    .home-obs-slogan {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+
+    .home-obs-description {
+        font-size: 15px;
+        line-height: 1.8;
+        overflow-wrap: break-word;
+    }
+
+}
