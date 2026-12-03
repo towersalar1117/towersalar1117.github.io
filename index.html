@@ -56,6 +56,62 @@
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
+<!-- DATOS ESTRUCTURADOS JSON-LD -->
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Person",
+            "@id": "https://towersalar1117.github.io/#persona",
+            "name": "Tomás Torres Alarcón",
+            "url": "https://towersalar1117.github.io/",
+            "image": "https://towersalar1117.github.io/assets/perfil.jpg",
+            "description": "Estudiante universitario y líder juvenil interesado en la participación ciudadana, el conocimiento territorial y el desarrollo de Cajicá.",
+            "sameAs": [
+                "https://www.instagram.com/tomas_torres_alar/",
+                "https://www.tiktok.com/@tomastorresalarco",
+                "https://www.facebook.com/profile.php?id=61562851056901"
+            ],
+            "knowsAbout": [
+                "Ciencias políticas",
+                "Participación ciudadana",
+                "Liderazgo juvenil",
+                "Desarrollo territorial",
+                "Políticas públicas"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://towersalar1117.github.io/#website",
+            "url": "https://towersalar1117.github.io/",
+            "name": "Tomás Torres Alarcón",
+            "alternateName": "Sabana de Cajicá",
+            "inLanguage": "es-CO",
+            "publisher": {
+                "@id": "https://towersalar1117.github.io/#persona"
+            }
+        },
+        {
+            "@type": "ProfilePage",
+            "@id": "https://towersalar1117.github.io/#perfil",
+            "url": "https://towersalar1117.github.io/",
+            "name": "Tomás Torres Alarcón | Liderazgo y futuro de Cajicá",
+            "isPartOf": {
+                "@id": "https://towersalar1117.github.io/#website"
+            },
+            "mainEntity": {
+                "@id": "https://towersalar1117.github.io/#persona"
+            },
+            "inLanguage": "es-CO"
+        }
+    ]
+}
+</script>
+
+<!-- FIN DATOS ESTRUCTURADOS -->
+
 </head>
 
 <body>
