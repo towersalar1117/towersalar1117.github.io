@@ -110,4 +110,72 @@
         "url": "https://www.insdeportescajica.gov.co/insdeportes-cajica-rindio-cuentas-a-la-comunidad-sobre-la-gestion-2025/",
         "tipo": "Publicación institucional"
     }
+
+,
+    {
+        "id": "pbot-acuerdo-04-2025",
+        "titulo": "Plan Básico de Ordenamiento Territorial - Acuerdo 04 de 2025",
+        "entidad": "Concejo Municipal de Cajicá",
+        "categoria": "Planeación",
+        "anio": 2025,
+        "vigencia": "Acuerdo del 22 de abril de 2025",
+        "descripcion": "Acuerdo municipal mediante el cual se adopta la revisión y modificación excepcional del Plan Básico de Ordenamiento Territorial de Cajicá.",
+        "url": "https://www.cajica.gov.co/docdown/archi/2025/Acuerdo/ACUERDO%2004%20DE%2022%20ABRIL%20DEL%202025.pdf#page=1",
+        "tipo": "Documento PDF"
+    },
+    {
+        "id": "cartografia-pbot-2025",
+        "titulo": "Cartografía oficial del PBOT de Cajicá",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Planeación",
+        "anio": 2025,
+        "vigencia": "2025",
+        "descripcion": "Mapas oficiales sobre clasificación del suelo, estructura ecológica, infraestructura vial, espacio público, equipamientos y zonas de riesgo.",
+        "url": "https://cajica.gov.co/planbasicodeordenamientoterritorial/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "expediente-municipal-pbot-2025",
+        "titulo": "Expediente Municipal del PBOT",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Planeación",
+        "anio": 2025,
+        "vigencia": "Revisión PBOT 2025",
+        "descripcion": "Documento técnico de análisis, evaluación y seguimiento del ordenamiento territorial del municipio.",
+        "url": "https://cajica.gov.co/docdown/archi/2025/DOCUMENTOS%20PBOT/DOCUMENTOS%20DIAGNOSTICO%202025/EXPEDIENTE%20MUNICIPAL%202025.pdf#page=44",
+        "tipo": "Documento PDF"
+    },
+    {
+        "id": "plan-movilidad-cajica-2026",
+        "titulo": "Planes de Movilidad Sostenible y Segura - Cajicá",
+        "entidad": "Gobernación de Cundinamarca",
+        "categoria": "Movilidad",
+        "anio": 2026,
+        "vigencia": "2026",
+        "descripcion": "Publicación institucional sobre las inversiones previstas, proyectos estratégicos, conectividad territorial y seguridad vial del Plan de Movilidad de Cajicá.",
+        "url": "https://www.cundinamarca.gov.co/dependencias/secmovilidad/noticias/mas-de-434000-habitantes-se-beneficiaran-con-los-nuevos-planes-de-movilidad-para-cuatro-municipios-de-cundinamarca",
+        "tipo": "Publicación institucional"
+    },
+    {
+        "id": "visor-plan-desarrollo-2026",
+        "titulo": "Visor de seguimiento al Plan de Desarrollo Municipal",
+        "entidad": "Secretaría de Planeación de Cajicá",
+        "categoria": "Gestión",
+        "anio": 2026,
+        "vigencia": "2024-2027",
+        "descripcion": "Portal de seguimiento y monitoreo de las metas, programas y avances del Plan de Desarrollo Municipal.",
+        "url": "https://cajica.gov.co/secretaria-de-planeacion/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "visor-politicas-publicas-2026",
+        "titulo": "Visores de seguimiento a las políticas públicas",
+        "entidad": "Secretaría de Planeación de Cajicá",
+        "categoria": "Gestión",
+        "anio": 2026,
+        "vigencia": "Consulta 2026",
+        "descripcion": "Herramientas institucionales de seguimiento a políticas públicas municipales, incluyendo juventud, vivienda, turismo, primera infancia, mujer y género.",
+        "url": "https://cajica.gov.co/secretaria-de-planeacion/",
+        "tipo": "Portal documental"
+    }
 ]
