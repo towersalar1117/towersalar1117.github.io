@@ -1533,10 +1533,11 @@ button:focus-visible {
 
 @media (max-width: 768px) {
 
-    .home-observatory {
-        padding: 60px 0;
-        scroll-margin-top: 90px;
-    }
+.home-observatory {
+    padding: 60px 24px;
+    box-sizing: border-box;
+    scroll-margin-top: 90px;
+}
 
     .home-obs-label {
         font-size: 9px;
