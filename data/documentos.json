@@ -1,0 +1,113 @@
+
+[
+    {
+        "id": "ficha-estadistica-2026",
+        "titulo": "Ficha Estadística Municipal de Cajicá",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "2026",
+        "descripcion": "Consolidado de indicadores estadísticos, demográficos, económicos, sociales y territoriales del municipio.",
+        "url": "https://cajica.gov.co/planeacion-estrategica/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "proyeccion-demografica-2026",
+        "titulo": "Proyección de demografía y población de Cajicá",
+        "entidad": "Secretaría de Planeación",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "2026",
+        "descripcion": "Información sobre las proyecciones demográficas y poblacionales del municipio.",
+        "url": "https://cajica.gov.co/planeacion-estrategica/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "base-demografica-2026",
+        "titulo": "Base demográfica de Cajicá",
+        "entidad": "Secretaría de Planeación",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "2026",
+        "descripcion": "Información estadística sobre la composición demográfica de Cajicá.",
+        "url": "https://cajica.gov.co/planeacion-estrategica/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "plan-desarrollo-2024-2027",
+        "titulo": "Plan de Desarrollo Municipal - Cajicá Ideal",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Planeación",
+        "anio": 2024,
+        "vigencia": "2024-2027",
+        "descripcion": "Instrumento de planeación municipal que establece los programas, objetivos y metas de la administración.",
+        "url": "https://cajica.gov.co/plan-de-desarrollo-2/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "informe-gestion-2024",
+        "titulo": "Informe de Gestión Municipal 2024",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Gestión",
+        "anio": 2024,
+        "vigencia": "2024",
+        "descripcion": "Seguimiento a los resultados de gestión y cumplimiento del Plan de Desarrollo Municipal durante 2024.",
+        "url": "https://cajica.gov.co/plan-de-desarrollo-2/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "informe-gestion-2025",
+        "titulo": "Informe de Gestión Municipal 2025",
+        "entidad": "Alcaldía de Cajicá",
+        "categoria": "Gestión",
+        "anio": 2025,
+        "vigencia": "2025",
+        "descripcion": "Informe institucional sobre la gestión municipal correspondiente a la vigencia 2025.",
+        "url": "https://web.cajica.gov.co/rendicion-de-cuentas/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "pobreza-multidimensional-2026",
+        "titulo": "Reporte de pobreza multidimensional",
+        "entidad": "Secretaría de Planeación",
+        "categoria": "Estadísticas",
+        "anio": 2026,
+        "vigencia": "2026",
+        "descripcion": "Reporte institucional relacionado con los indicadores de pobreza multidimensional del municipio.",
+        "url": "https://cajica.gov.co/planeacion-estrategica/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "estados-financieros-deporte-2025",
+        "titulo": "Estados financieros de INSDEPORTES",
+        "entidad": "INSDEPORTES Cajicá",
+        "categoria": "Deporte",
+        "anio": 2025,
+        "vigencia": "2025",
+        "descripcion": "Información financiera y contable del Instituto Municipal de Deportes y Recreación.",
+        "url": "https://www.insdeportescajica.gov.co/estados-financieros/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "informe-deporte-2024",
+        "titulo": "Informe de Gestión de INSDEPORTES",
+        "entidad": "INSDEPORTES Cajicá",
+        "categoria": "Deporte",
+        "anio": 2024,
+        "vigencia": "2024",
+        "descripcion": "Resultados de gestión del Instituto Municipal de Deportes y Recreación durante 2024.",
+        "url": "https://www.insdeportescajica.gov.co/rendicion-de-cuentas/",
+        "tipo": "Portal documental"
+    },
+    {
+        "id": "rendicion-deporte-2025",
+        "titulo": "Rendición de cuentas de INSDEPORTES 2025",
+        "entidad": "INSDEPORTES Cajicá",
+        "categoria": "Deporte",
+        "anio": 2025,
+        "vigencia": "2025",
+        "descripcion": "Publicación institucional sobre los avances, resultados y logros del sector deportivo durante 2025.",
+        "url": "https://www.insdeportescajica.gov.co/insdeportes-cajica-rindio-cuentas-a-la-comunidad-sobre-la-gestion-2025/",
+        "tipo": "Publicación institucional"
+    }
+]
