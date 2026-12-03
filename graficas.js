@@ -313,11 +313,41 @@
             Chart.defaults.font.family = "Montserrat, Arial, sans-serif";
             Chart.defaults.color = colores.azul;
 
-            graficas.forEach(config => {
 
-                crearGrafica(contenedor, config, registros);
+graficas.forEach(config => {
 
-            });
+    crearGrafica(contenedor, config, registros);
+
+});
+
+/* AJUSTAR NAVEGACIÓN AL TERMINAR LA CARGA */
+
+if (window.location.hash === "#biblioteca-documental") {
+
+    requestAnimationFrame(() => {
+
+        requestAnimationFrame(() => {
+
+            const biblioteca = document.getElementById(
+                "biblioteca-documental"
+            );
+
+            if (biblioteca &&
+                window.location.hash === "#biblioteca-documental") {
+
+                biblioteca.scrollIntoView({
+                    behavior: "instant",
+                    block: "start"
+                });
+
+            }
+
+        });
+
+    });
+
+}
+
 
         } catch (error) {
 
